@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.title-font {
+  font-family: 'Playfair Display', sans-serif;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* New Hero Background - Dark Luxury Furniture */
+.hero-bg {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.80)),
+    url('https://auramodernhome.com/cdn/shop/articles/modern_house_interior_design_hero_scene_wide_angle_living_room_with_clean_lines_and_intentional_negative_space-2761483.webp?crop=center&height=1200&v=1770419409&width=1200');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;   /* smooth scroll feel */
+}
